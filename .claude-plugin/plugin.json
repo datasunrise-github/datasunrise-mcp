@@ -1,7 +1,7 @@
 {
   "name": "datasunrise",
   "displayName": "DataSunrise",
-  "version": "12.3.3.31800",
+  "version": "12.3.4.31863",
   "description": "Connect Claude Code to a DataSunrise Database Security Suite installation: downloads the matching MCP server from DataSunrise and registers it.",
   "author": {
     "name": "DataSunrise",
